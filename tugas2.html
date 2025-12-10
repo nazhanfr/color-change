@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="tekswarna">ganti warna teks ini</h1>
+
+    <input type="color" id="pilihwarna">
+
+    <script>
+        const teks = document.getElementById("tekswarna");
+        const pilihwarna = document.getElementById("pilihwarna");
+        pilihwarna.addEventListener("input", function() {
+            teks.style.color = pilihwarna.value;
+        });
+    </script> 
+</body>
+</html>

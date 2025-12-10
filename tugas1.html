@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Ubah Warna Teks</title>
+</head>
+<body>
+  <p id="teks">teks ini akan berubah!</p>
+  <button id="tombol">pengubah warna</button>
+
+  <script>
+    const teks = document.getElementById("teks");
+    const tombol = document.getElementById("tombol");
+
+    const warnaList = ["red", "blue", "green", "purple", "orange"];
+    let index = 0;
+
+    tombol.addEventListener("click", () => {
+      teks.style.color = warnaList[index];   
+      index = (index + 1) % warnaList.length; 
+    });
+  </script>
+</body>
+</html>
